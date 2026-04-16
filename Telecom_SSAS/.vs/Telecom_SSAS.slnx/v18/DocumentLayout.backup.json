@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI\\power bi sohag\\sql bi\\project _ telecom\\Telecom_SSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B3F37A7-BB9C-E49E-9639-0F5E101D7AFB}|Telecom_SSAS\\Telecom_SSAS.dwproj|D:\\ITI\\power bi sohag\\sql bi\\project _ telecom\\Telecom_SSAS\\Telecom_SSAS\\Telecom DWH-DSV.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0B3F37A7-BB9C-E49E-9639-0F5E101D7AFB}|Telecom_SSAS\\Telecom_SSAS.dwproj|solutionrelative:Telecom_SSAS\\Telecom DWH-DSV.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Telecom DWH-DSV.cube [Design]",
+              "DocumentMoniker": "D:\\ITI\\power bi sohag\\sql bi\\project _ telecom\\Telecom_SSAS\\Telecom_SSAS\\Telecom DWH-DSV.cube",
+              "RelativeDocumentMoniker": "Telecom_SSAS\\Telecom DWH-DSV.cube",
+              "ToolTip": "D:\\ITI\\power bi sohag\\sql bi\\project _ telecom\\Telecom_SSAS\\Telecom_SSAS\\Telecom DWH-DSV.cube [Design]",
+              "RelativeToolTip": "Telecom_SSAS\\Telecom DWH-DSV.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-16T00:33:01.832Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

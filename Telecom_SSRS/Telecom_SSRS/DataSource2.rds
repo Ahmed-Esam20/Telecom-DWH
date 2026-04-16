@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RptDataSource xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="DataSource2">
+  <ConnectionProperties>
+    <Extension>OLEDB-MD</Extension>
+    <ConnectString>Data Source=(local);Initial Catalog=Telecom_SSAS</ConnectString>
+  </ConnectionProperties>
+  <DataSourceID>68bf171b-8eef-4733-be57-0bf1daf9926e</DataSourceID>
+</RptDataSource>

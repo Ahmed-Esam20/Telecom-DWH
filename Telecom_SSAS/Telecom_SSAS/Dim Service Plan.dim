@@ -1,0 +1,219 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="553cfeba-cf87-4ad1-b9a7-1462ef42d26f" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Service Plan</ID>
+  <Name>Dim Service Plan</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1570" scrolltop="-3842" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="6181" y="11070" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_ServicePlan" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_ServicePlan" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1570</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-3842</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="41a0627e-c6bb-4adb-a450-44661f30062c">
+    <DataSourceViewID>Telecom DWH-DSV</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="03e7cdda-79cd-4520-989c-afd0d3e0ad28">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="00c13ab4-56cc-447c-a332-9af00b5c5faf">
+      <ID>Plan Key</ID>
+      <Name>Plan Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="696b3094-4149-48ee-91c4-f835a8161b30">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e1f4663a-d07f-494e-a0d6-c8ff08714d02">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>Plan_Key</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="47d0e072-410c-4bde-bd4d-2973c309825e">
+          <AttributeID>Plan ID</AttributeID>
+          <Name>Plan ID</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="349cfd30-368a-4107-a7f0-a65288c9f2d9">
+          <AttributeID>Plan Name</AttributeID>
+          <Name>Plan Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="51852521-82ac-4f29-bafb-129c6e632268">
+          <AttributeID>Monthly Fee</AttributeID>
+          <Name>Monthly Fee</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="161d83e6-b05a-4d2b-8b8d-e288c10832fa">
+          <AttributeID>Minutes Limit</AttributeID>
+          <Name>Minutes Limit</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e36210b6-de9d-4280-a13d-50f7391e7192">
+          <AttributeID>Data Limit</AttributeID>
+          <Name>Data Limit</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d3e0de46-0bf0-4dfa-9bdb-6f327297cab8">
+          <AttributeID>SMS Limit</AttributeID>
+          <Name>SMS Limit</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2d8ebb2c-b335-4a76-bb3f-7a57b36b481d">
+      <ID>Plan ID</ID>
+      <Name>Plan ID</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="94a74b2c-1692-4aa6-88dd-3906ae864fce">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ba4286c4-23b5-4436-a0cb-4061df5e7890">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>PlanID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4ae9302b-2163-490b-b6fa-658df3337376">
+      <ID>Plan Name</ID>
+      <Name>Plan Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e04b3f21-dd5b-4b39-a863-2ab8fadc16d3">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4a0ffc6a-16f3-47fd-8338-28e8e767aba6">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>Plan_Name</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cecb7a37-c517-4430-9cd5-3d9539d6cbf9">
+      <ID>Monthly Fee</ID>
+      <Name>Monthly Fee</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0025f3d4-bb60-426d-b3ad-d7e8be602f0f">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="83a73958-f3e0-4320-8abd-b675655340ed">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>Monthly_Fee</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="eb0bf6a5-dca5-4a5e-a892-08ce6feec639">
+      <ID>Minutes Limit</ID>
+      <Name>Minutes Limit</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ae159168-019a-4f81-aa77-339146a75663">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="fe84aab3-eaef-4d52-ab2b-bf5033cf2f6d">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>Minutes_Limit</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0663acc3-cb13-49ad-906e-5f7154fffd04">
+      <ID>Data Limit</ID>
+      <Name>Data Limit</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e24256b1-0904-4161-990b-4be06db63ab2">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7880f0e6-c2c6-4f57-8c47-05c6f691361a">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>Data_Limit</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="134846f3-47a7-4696-a6cd-8cd05b6fba6d">
+      <ID>SMS Limit</ID>
+      <Name>SMS Limit</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="01e70038-70f5-42da-951a-f5717023a5b0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="bebc2a88-5cf1-4fc4-8760-b5a316bfe2d3">
+            <TableID>dbo_Dim_ServicePlan</TableID>
+            <ColumnID>SMS_Limit</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
